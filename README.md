@@ -7,9 +7,9 @@ Mod para Valheim (BepInEx, client-side): itens colhidos vão direto para o inven
 For players, see [package/README.md](package/README.md). That file is also the Thunderstore page.
 Para jogadores, veja [package/README.md](package/README.md).
 
-Download: [Thunderstore](https://thunderstore.io/c/valheim/p/DJAventuras/GatherTweaks/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4897) · [GitHub Releases](https://github.com/Felihens/GatherTweaks/releases)
+Download: [Thunderstore](https://thunderstore.io/c/valheim/p/DJAventuras/GatherTweaks/) · [Nexus Mods](https://www.nexusmods.com/valheim/mods/4897) · [GitHub Releases](https://github.com/AbsollKeeper/GatherTweaks/releases)
 
-Sister mods / mods irmãos: [Gather Tweaks](https://github.com/Felihens/GatherTweaks), [Build Tweaks](https://github.com/Felihens/BuildTweaks), [DigForHoe](https://github.com/Felihens/DigForHoe), [Resource Scanner](https://github.com/Felihens/ResourceScanner), [Ore Weak Spots](https://github.com/Felihens/OreWeakSpots), [Tree Weak Spots](https://github.com/Felihens/TreeWeakSpots).
+Sister mods / mods irmãos: [Gather Tweaks](https://github.com/AbsollKeeper/GatherTweaks), [Build Tweaks](https://github.com/AbsollKeeper/BuildTweaks), [DigForHoe](https://github.com/AbsollKeeper/DigForHoe), [Resource Scanner](https://github.com/AbsollKeeper/ResourceScanner), [Ore Weak Spots](https://github.com/AbsollKeeper/OreWeakSpots), [Tree Weak Spots](https://github.com/AbsollKeeper/TreeWeakSpots).
 
 ## Building
 

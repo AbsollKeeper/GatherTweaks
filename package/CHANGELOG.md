@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 1.2.0
 - New option SwitchWhileRunning (off by default): switch weapons and tools while running, at full speed, instead of having to stop. / Nova opção SwitchWhileRunning (desligada por padrão): troque de arma e ferramenta correndo, na velocidade máxima, sem precisar parar.
 

@@ -15,7 +15,7 @@ namespace GatherTweaks
     {
         public const string GUID = "felih.GatherTweaks";
         public const string NAME = "Gather Tweaks";
-        public const string VERSION = "1.2.0";
+        public const string VERSION = "1.2.1";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<SlowdownMode> NoSlowdown;
